@@ -1,0 +1,4 @@
+dotenv
+mcp
+httpx
+mcp[cli]
